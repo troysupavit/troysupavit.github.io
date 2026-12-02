@@ -103,7 +103,7 @@ const USER_CONFIG = {
     {
       period:      "2020",
       role:        "Undergraduate Research Assistant",
-      institution: "University of California, Los Angeles",
+      institution: "California State University, Fullerton",
       description: "Conducted research on historical cases of illicit drug trafficking involving cryptocurrency and darknet marketplaces, including the Silk Road, to support efforts to understand and prevent cryptocurrency-facilitated drug dealing. Analyzed and synthesized findings from previous cases to identify relevant patterns, methods, and implications. Collaborated with the research team to prepare a survey research paper summarizing the findings for faculty review.",
       links:       {},
     },
