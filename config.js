@@ -3,30 +3,65 @@
 // No HTML/CSS knowledge required.
 // ─────────────────────────────────────────────────────────────────────────────
 
-const USER_CONFIG = {
-  name:       "Supavit (Troy) Pitaknarongphorn",
-  initials:   "SP",
+const USER_CONFIG = 
+{
+  name:      "Supavit (Troy) Pitaknarongphorn",
+  initials:  "SP",
   siteTitle: "Homepage",
-  roles: [
-    { role: "PhD Applicant", university: "" },
-    { role: "Master's Student, M.S. Information Technology - Information Security", university: "Carnegie Mellon University" }
-  ],
-  email:      "spitakna@andrew.cmu.edu",
-  bio: [
-    "Hi, I’m Troy, a master’s student in Information Technology - Information Security, Cyber Forensics and Incident Response track at Carnegie Mellon University (CMU). I earned my B.S. in Computer Science and Engineering, Entrepreneurship minor, from the University of California, Los Angeles (UCLA).",
-    "My interests lie at the intersection of cybersecurity, cybercrime, and artificial intelligence, with a focus on understanding and preventing online fraud, scams, and phishing attacks. I am particularly interested in how cyberattacks exploit human vulnerabilities and how we can develop effective systems to detect, investigate, and prevent these threats.",
-    "As AI systems become increasingly capable of reading emails, communicating with users, and taking actions on their behalf, I am also interested in how cybercriminals may adapt their tactics to target AI agents. My current research explores the characteristics and differences between human-targeted phishing and AI-agent-targeted prompt injection in email.",
-    "Ultimately, I hope to contribute to research and develop practical security solutions that protect people from evolving cyber threats in an increasingly AI-driven world.",
-  ],
-  photo:      "assets/portrait.jpeg",   // optional: path to your photo, e.g. "assets/photo.jpg"
+  email:     "spitakna@andrew.cmu.edu",
+  photo:     "assets/portrait.jpeg",
 
-  stats: [
-    { value: "4", label: "Labs"},
-    { value: "10+",  label: "Projects" },
-    { value: "9", label: "Awards" }
+  roles: 
+  [
+    { 
+      role:       "PhD Applicant", 
+      university: "" 
+    },
+    { 
+      role:       "Master's Student, M.S. Information Technology - Information Security", 
+      university: "Carnegie Mellon University" 
+    }
   ],
 
-  links: {
+  bio: 
+  [
+    `Hi, I’m Troy, a master’s student in Information Technology - Information Security, Cyber 
+    Forensics and Incident Response track at Carnegie Mellon University (CMU). I earned my B.S. in 
+    Computer Science and Engineering, Entrepreneurship minor, from the University of California, 
+    Los Angeles (UCLA).`,
+
+    `My interests lie at the intersection of cybersecurity, cybercrime, and artificial 
+    intelligence, with a focus on understanding and preventing online fraud, scams, and phishing 
+    attacks. I am particularly interested in how cyberattacks exploit human vulnerabilities and 
+    how we can develop effective systems to detect, investigate, and prevent these threats.`,
+
+    `As AI systems become increasingly capable of reading emails, communicating with users, and 
+    taking actions on their behalf, I am also interested in how cybercriminals may adapt their 
+    tactics to target AI agents. My current research explores the characteristics and differences 
+    between human-targeted phishing and AI-agent-targeted prompt injection in email.`,
+
+    `Ultimately, I hope to contribute to research and develop practical security solutions that 
+    protect people from evolving cyber threats in an increasingly AI-driven world.`,
+  ],
+  
+  stats: 
+  [
+    { 
+      value: "4", 
+      label: "Labs"
+    },
+    { 
+      value: "10+",  
+      label: "Projects" 
+    },
+    { 
+      value: "9", 
+      label: "Awards" 
+    }
+  ],
+
+  links: 
+  {
     linkedin: "https://www.linkedin.com/in/supavitpitak/",
     scholar:  "",
     github:   "https://github.com/troysupavit",
@@ -34,57 +69,105 @@ const USER_CONFIG = {
     resume:   "assets/resume.pdf",
   },
 
-  education: [
-    { period: "2025-Present", degree: "M.S. in Information Technology - Information Security, Cyber Forensics and Incident Response Track", institution: "Carnegie Mellon University" },
-    { period: "2021-2025",    degree: "B.S. in Computer Science and Engineering, Entrepreneurship Minor",  institution: "University of California, Los Angeles" },
+  education: 
+  [
+    { 
+      period:      "2025-Present", 
+      degree:      "M.S. in Information Technology - Information Security, Cyber Forensics and Incident Response Track", 
+      institution: "Carnegie Mellon University" 
+    },
+    { 
+      period:      "2021-2025",    
+      degree:      "B.S. in Computer Science and Engineering, Entrepreneurship Minor",  
+      institution: "University of California, Los Angeles" 
+    },
   ],
 
-  publications: [
+  publications: 
+  [
 
   ],
 
-  experience: [
+  experience: 
+  [
     {
       period:      "2026-Present",
       role:        "Master's Thesis",
       institution: "Carnegie Mellon University",
-      description: "Looks at how email scams change when the target isn't a person but an AI assistant that reads and acts on emails. It compares traditional phishing emails with these newer prompt-injection attacks to see how they differ and whether they can be told apart. It then tests how well different detection tools catch each type, and what that means for protecting people and AI systems from fraud.",
-      links:       {},
+      description: 
+        `Investigating how email-based threats change when the target shifts from human recipients 
+        to autonomous LLM-based agents. The research compares legitimate email, human-targeted 
+        phishing and AI-agent-targeted prompt injection across linguistic, structural, semantic 
+        and behavioral characteristics, using a feature taxonomy that covers social engineering, 
+        email metadata, injected instructions and intended agent actions. The study aims to inform 
+        the prevention of fraud, scams and cybercrime.`,
+      links: {},
     },
     {
       period:      "2026-Present",
       role:        "Graduate Research Assistant",
       institution: "CMU Security & AI Research Lab",
-      description: "Built a data pipeline for a VPN research project, analysing experiments across multiple providers and protocols to compare device power draw and network path behaviour with and without VPN encryption. Wrote the tooling end to end: experiment-quality validation, IP metadata enrichment for network attribution, and analysis scripts isolating the VPN-specific portion of each network path. Findings show VPN encryption substantially lengthens network paths and introduces additional network operators along the route, though much of the apparent overhead traces to the shared client-to-server segment rather than the VPN tunnel itself.",
-      links:       {},
+      description: 
+        `Built a data pipeline analysing experiments across multiple VPN providers and protocols 
+        to compare device power draw and network path behaviour with and without VPN encryption. 
+        Wrote the tooling end to end: experiment-quality validation, IP metadata enrichment for 
+        network attribution, and analysis scripts isolating the VPN-specific portion of each 
+        network path.`,
+      links: {},
     },
     {
       period:      "2025",
       role:        "Undergraduate Teaching Assistant",
       institution: "UCLA Tech Commercialization",
-      description: "Supported students in understanding technology commercialization, intellectual property protection, and startup development. Facilitated student learning through practical case studies, class discussions, and guidance on applying course concepts to real-world business scenarios. Supported the instructor in fostering student engagement and developing critical thinking and analytical skills.",
-      links:       {},
+      description: 
+        `Supported students in understanding technology commercialization, intellectual property 
+        protection, and startup development. Facilitated student learning rough practical case 
+        studies, class discussions, and guidance on applying course concepts to real-world 
+        business scenarios. Supported the instructor in fostering student engagement and 
+        developing critical thinking and analytical skills.`,
+      links: {},
     },
     {
       period:      "2025",
       role:        "Software Engineering and Business Development Intern",
       institution: "UniShack",
-      description: "Created a webscraper leveraging Python and Beautiful Soup, gathering 1000+ contacts for customer acquisition purposes. Developed an LLM agent with OpenAI API to find 1000+ contact information based on existing potential partner data. Produced a standardized expansion flow chart for future campuses, being deployed on next known 5 campuses.",
-      links:       {report: "assets/UCLA_Entrepreneurship_report.pdf", ppt: "assets/UCLA_Entrepreneurship_ppt.pdf" },
+      description: 
+        `Created a webscraper gathering contacts for customer acquisition purposes. Developed an 
+        LLM agent to find contact information based on existing potential partner data. Produced a 
+        standardized expansion flow chart for future campuses, being deployed on next known 5 
+        campuses.`,
+      links:       
+      {
+        report: "assets/UCLA_Entrepreneurship_report.pdf", 
+        ppt:    "assets/UCLA_Entrepreneurship_ppt.pdf" 
+      },
     },
     {
       period:      "2024-2025",
       role:        "Undergraduate Research Assistant",
       institution: "UCLA Security & Privacy Lab",
-      description: "Studied 5 research papers on software security analysis & detection tools, virtual reality systems, and existing vulnerabilities. Analyzed 100+ source codes and libraries from Unity and Unreal Engine to find vulnerabilities and identify patterns. Created vulnerability detection software for virtual reality applications based on identified patterns from 100+ assets.",
-      links:       {discussion_ppt: "assets/UCLA_research_litrev_ppt.pdf"},
+      description: 
+        `Investigated vulnerabilities in augmented and virtual reality applications by analyzing 
+        assets and libraries in Unity and Unreal Engine, identifying recurring vulnerability 
+        patterns, and developing software to detect them. Evaluated LLMs' ability to solve CTF 
+        challenges by collecting challenges and corresponding write-ups, evaluating model 
+        performance, and developing a multi-agent system incorporating data ingestion, 
+        retrieval-augmented generation, and Docker-based execution.`,
+      links:
+      {
+        discussion_ppt: "assets/UCLA_research_litrev_ppt.pdf"
+      },
     },
     {
       period:      "2024",
       role:        "Thai CERT Intern",
       institution: "Ministry of Digital Economy and Society",
-      description: "Investigated cybercrime activities using Group IB and wrote 20+ daily reports on activities and potential dangers. Drafted 4 weekly reports compiling 10k+ records separated by sectors, critical levels, and types of attacks. Translated 5+ articles related to cybersecurity from English to Thai, ensuring relevant information is preserved.",
-      links:       {},
+      description: 
+        `Investigated cybercrime activities using Group IB and analyzed attributes based on the 
+        attackers. Drafted reports compiling records separated by sectors, critical levels, and 
+        types of attacks. Translated articles related to cybersecurity from English to Thai, 
+        ensuring relevant information is preserved.`,
+      links: {},
     },
     {
       period:      "2023",
